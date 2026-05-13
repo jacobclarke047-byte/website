@@ -1,20 +1,26 @@
 # Quant Trading Learning Lab
 
-A simple single-page website to learn and practice quant trading concepts.
+A browser-based quant learning app with simple backtesting and journaling.
 
-## Features
+## What improved
 
-- **Learn tab**: quick explanations of returns, volatility, Sharpe ratio, drawdown, and common biases.
-- **Backtest Lab**: run an SMA crossover strategy over synthetic daily prices and inspect metrics.
-- **Strategy Journal**: store strategy hypotheses and notes in browser localStorage.
-- **Dashboard**: view key performance metrics and an equity-curve chart.
+- Deterministic synthetic data generator (seeded) for reproducible runs.
+- CSV import support (`Date,Close` style) so you can test real historical data.
+- Added risk-free-rate input and extra metrics (Sortino + trade count).
+- Better validation and error handling in the backtest form.
+- Added educational links that open in a new tab.
+
+## App sections
+
+1. **Learn**: quick definitions and references.
+2. **Backtest Lab**: SMA crossover controls + CSV upload.
+3. **Strategy Journal**: save experiment hypotheses, params, and outcomes.
+4. **Dashboard**: key metrics + equity curve.
 
 ## Run locally
-
-Because this app is static HTML/CSS/JS, you can run it with any simple file server:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000`.
+Visit <http://localhost:8000>.
